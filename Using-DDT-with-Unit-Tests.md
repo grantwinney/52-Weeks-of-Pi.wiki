@@ -3,9 +3,6 @@ One way to keep your [unit tests](http://docs.python-guide.org/en/latest/writing
 For example, using NUnit again, it reduces code like this...
 
 ```
-[TestCase(12,3,4)]
-[TestCase(12,2,6)]
-[TestCase(12,4,3)]
 public void DivideTest_DividingTwelveByThreeIsFour()
 {
   Assert.AreEqual(4, 12 / 3);
