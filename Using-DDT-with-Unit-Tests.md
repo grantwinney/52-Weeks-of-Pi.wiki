@@ -40,7 +40,7 @@ class JoystickColorWheelTests(unittest.TestCase):
     @data((510, 484, False),
           (510.1, 484.1, True))
     @unpack
-    def test(self, x, y, expected_result):
+    def test_is_joystick_near_center(self, x, y, expected_result):
         self.assertEqual(jcw.is_joystick_near_center(x, y), expected_result)
 ```
 
