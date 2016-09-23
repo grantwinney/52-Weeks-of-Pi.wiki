@@ -37,7 +37,8 @@ Here's one of the tests I wrote:
 @ddt
 class JoystickColorWheelTests(unittest.TestCase):
 
-    @data((510, 484, False), (510.1, 484.1, True))
+    @data((510, 484, False),
+          (510.1, 484.1, True))
     @unpack
     def test(self, x, y, expected_result):
         self.assertEqual(jcw.is_joystick_near_center(x, y), expected_result)
