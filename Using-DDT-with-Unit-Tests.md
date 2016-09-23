@@ -1,4 +1,4 @@
-One way to keep your [unit tests](http://docs.python-guide.org/en/latest/writing/tests/) [DRY](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself) is to run multiple values through the same single unit test. In some libraries, like NUnit, this is referred to as a [TestCase](http://nunit.org/?p=testCase&r=2.5).
+One way to keep your [unit tests](http://docs.python-guide.org/en/latest/writing/tests/) [DRY](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself) is to run multiple values through the same single unit test. In some libraries, like NUnit (C#), this is referred to as a [TestCase](http://nunit.org/?p=testCase&r=2.5).
 
 For example, using NUnit again, it reduces code like this...
 
