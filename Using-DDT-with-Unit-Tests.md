@@ -57,4 +57,4 @@ AttributeError: 'TestLoader' object has no attribute 'makeTest'
 Process finished with exit code 1
 ```
 
-There's probably a work-around out here, but running the entire suite of tests instead of a single one fixes the issue.
+There's probably a work-around out there, but for now running the entire suite of tests instead of a single one fixes the issue.
